@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guess the number</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+ <div  class="container">
+    <h1>number guessing game</h1>
+    <p class="discription">I`m thinking of a number between 1 to 100</p>
+<div id="section" >
+    <h3>select a difficulty level.</h3>
+    <div class="btn">
+        <button class="chancebtn" data-chance="10">Easy(10 chances)</button>
+        <button class="chancebtn" data-chance="7">Medium(7 chances)</button>
+        <button class="chancebtn" data-chance="5">Hard(5 chances)</button>
+    </div>
+</div>   
+<div id="gameplay" class="hidden">
+    <p id="chanceleft">chance remaining: <span id="chancecount">0</span></p>
+    <div class="input">
+        <input type="number" id="guess-input" placeholder="enter 1 to 100">
+        <button id="submit">Guess</button>
+    </div>
+    <p id="feedback"></p>
+        <button id="restartbtn" class="hidden">Play Again</button>
+    
+</div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
